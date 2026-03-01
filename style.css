@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    min-height: 100vh;
+    padding: 40px;
+    color: white;
+}
+
+/* Main Heading */
+.mainHeading {
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: white;
+}
+
+
+/* Main Layout */
+body {
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    grid-template-rows: auto auto;
+    gap: 25px;
+}
+
+/* Weather Form Card */
+#weatherForm {
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(15px);
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+}
+
+/* Label */
+label {
+    font-size: 18px;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 12px;
+}
+
+/* Input */
+#city {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+/* Button */
+#search {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    background: linear-gradient(45deg, #00c6ff, #0072ff);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#search:hover {
+    transform: scale(1.05);
+}
+
+/* Search History Section */
+h3 {
+    grid-column: 1 / 2;
+    margin-top: -10px;
+}
+
+.SearchHistory {
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(15px);
+    padding: 15px;
+    border-radius: 16px;
+    min-height: 100px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+}
+
+/* Weather Info Card */
+.info {
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(15px);
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    body {
+        grid-template-columns: 1fr;
+    }
+}
